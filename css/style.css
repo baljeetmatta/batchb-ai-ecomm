@@ -1,0 +1,29 @@
+ .grid-4
+{
+    display: grid;
+    grid-template-columns: auto auto auto auto;    
+    column-gap: 10px;
+    row-gap: 10px;
+}
+.grid-4 div{
+    padding:5px;
+}
+.flex-items
+{
+    display: flex;
+    justify-content: space-between;
+}
+#products img{
+    width:150px;
+}
+.bordered{
+    border:1px solid gainsboro;
+    border-radius: 10px;;
+}
+.grid-4 img
+{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+
+}
